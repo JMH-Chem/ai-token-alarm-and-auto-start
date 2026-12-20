@@ -5,9 +5,8 @@ tests → build (sdist + wheel, `twine check`) → GitHub Release (notes from `C
 
 ## One-time setup
 
-1. **Choose a license and add a `LICENSE` file.** The PyPI job refuses to publish without one —
-   an upload cannot be undone, and code without a license may not legally be used by others.
-   (MIT is the common choice for small tools.) Also add `license = "MIT"` (or yours) to `pyproject.toml`.
+1. ~~Choose a license~~ — done: **MIT** (`LICENSE`, `license = "MIT"` in `pyproject.toml`).
+   The PyPI job still checks that a `LICENSE` file exists, because an upload cannot be undone.
 2. **Reserve the PyPI name.** On https://pypi.org/manage/account/publishing/ add a *pending publisher*:
    project `tokenalarm`, owner `JMH-Chem`, repository `ai-token-alarm-and-auto-start`,
    workflow `release.yml`, environment `pypi`. (Do this early — until then anyone could take the name.)

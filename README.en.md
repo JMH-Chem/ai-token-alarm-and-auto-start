@@ -181,4 +181,4 @@ python -m pytest
 
 ## License
 
-**Not chosen yet.** Until a license is added, the code may not be reused without the author's permission.
+[MIT](https://github.com/JMH-Chem/ai-token-alarm-and-auto-start/blob/main/LICENSE) — free to use, modify and redistribute; keep the copyright and license notice.

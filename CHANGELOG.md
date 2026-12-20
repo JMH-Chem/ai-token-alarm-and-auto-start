@@ -2,6 +2,8 @@
 
 ## [0.2.0] - 2026-11-09
 
+Licensed under the MIT License.
+
 ### Added
 - One-line Windows installer (`install.ps1`): installs uv + a private Python 3.12, installs TokenAlarm,
   starts the setup wizard. Re-running it updates; `TOKENALARM_UNINSTALL=1` removes.

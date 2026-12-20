@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=68", "wheel"]
+requires = ["setuptools>=77", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -8,6 +8,8 @@ dynamic = ["version"]
 description = "Forecast your Claude subscription usage and spend leftover quota on your own queued tasks before it resets (Windows-first)."
 readme = "README.en.md"
 requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
 authors = [{ name = "JMH-Chem" }]
 keywords = ["claude", "claude-code", "anthropic", "usage", "quota", "rate-limit", "automation", "windows"]
 classifiers = [
